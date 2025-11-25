@@ -1,0 +1,1 @@
+darkMode: ['selector', '[data-theme="dark"]', '.dark'],
